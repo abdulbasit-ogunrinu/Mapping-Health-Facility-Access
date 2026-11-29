@@ -4,7 +4,9 @@ This project examines how equitably functional health facilities are distributed
 
 **Coverage:** 36 states + FCT, 774 LGAs · GRID3 Health Facilities v4.0 (2026) · WorldPop 2025 population (1 km) · OCHA COD-AB boundaries · compiled 28 Nov 2026.
 
-[Dashboard](outputs/dashboard.html) · [Full report](outputs/report.md) · [State map](outputs/maps/state_access_interactive.html) · [LGA map + facilities](outputs/maps/lga_access_interactive.html) · [Sources and caveats](data/raw/sources.md)
+**Live:** [Dashboard](https://abdulbasit-ogunrinu.github.io/Mapping-Health-Facility-Access/outputs/dashboard.html) · [State map](https://abdulbasit-ogunrinu.github.io/Mapping-Health-Facility-Access/outputs/maps/state_access_interactive.html) · [LGA map + facilities](https://abdulbasit-ogunrinu.github.io/Mapping-Health-Facility-Access/outputs/maps/lga_access_interactive.html)
+
+**Files:** [Full report](outputs/report.md) · [Sources and caveats](data/raw/sources.md) · [Repository](https://github.com/abdulbasit-ogunrinu/Mapping-Health-Facility-Access)
 
 ---
 
