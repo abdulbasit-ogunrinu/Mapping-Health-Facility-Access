@@ -1,0 +1,6 @@
+# GitHub language statistics
+# The generated dashboard and interactive maps are build artefacts (~34 MB of
+# HTML) and would otherwise dominate the language bar. Keep the statistics
+# focused on the actual source code in src/.
+outputs/** linguist-generated=true
+outputs/** linguist-detectable=false
