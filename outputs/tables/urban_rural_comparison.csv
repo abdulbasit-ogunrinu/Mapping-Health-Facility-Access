@@ -1,0 +1,4 @@
+area_class,definition,population,functional_facilities_geolocated,facilities_per_10000
+Urban,grid cell >= 500 people/km2,183167247.99032593,19825,1.0823441536364113
+Rural,grid cell < 500 people/km2,51652149.86714311,4309,0.8342343950994061
+Urban (strict),grid cell >= 1000 people/km2 — sensitivity check,,17463,

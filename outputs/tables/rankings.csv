@@ -1,0 +1,81 @@
+level,rank,metric,name,state,zone,population,functional_facilities,value
+state,1,facilities_per_10000,Benue,,North Central,6778351.216689967,2115,3.1202278140919435
+state,2,facilities_per_10000,Imo,,South East,6435816.418942127,1932,3.001950140022123
+state,3,facilities_per_10000,Abia,,South East,4432577.867150539,1249,2.8177733983112487
+state,4,facilities_per_10000,Ebonyi,,South East,3586651.2000502776,992,2.76581118338492
+state,5,facilities_per_10000,Lagos,,South West,13033765.42239988,3397,2.6063074559880466
+state,6,facilities_per_10000,Osun,,South West,5432659.471534099,1365,2.5125815581710755
+state,7,facilities_per_10000,Anambra,,South East,6725638.222389175,1678,2.494930509961206
+state,8,facilities_per_10000,Enugu,,South East,5057205.944645565,1227,2.426240919255256
+state,9,facilities_per_10000,Edo,,South South,5104681.485113155,1202,2.35470127471304
+state,10,facilities_per_10000,Taraba,,North East,3334270.5636970764,784,2.351338876142949
+state,1,facilities_per_10000,Jigawa,,North West,6522398.226273533,73,0.11192202234132426
+state,2,facilities_per_10000,Yobe,,North East,4268099.067727421,158,0.3701882207812205
+state,3,facilities_per_10000,Borno,,North East,7542871.99369157,368,0.4878778273153439
+state,4,facilities_per_10000,Zamfara,,North West,5224378.611250732,287,0.5493476284087522
+state,5,facilities_per_10000,Bauchi,,North East,7678824.626544176,430,0.5599815348218465
+state,6,facilities_per_10000,Kebbi,,North West,5109606.637484993,290,0.5675583671598277
+state,7,facilities_per_10000,Gombe,,North East,3681925.747512883,230,0.6246731079662958
+state,8,facilities_per_10000,Sokoto,,North West,5814268.254409421,377,0.6484048955155981
+state,9,facilities_per_10000,Katsina,,North West,9280352.25098792,665,0.7165676280544295
+state,10,facilities_per_10000,Kano,,North West,15537706.232339302,1200,0.7723147690245218
+state,1,population_per_facility,Jigawa,,North West,6522398.226273533,73,89347.92090785662
+state,2,population_per_facility,Yobe,,North East,4268099.067727421,158,27013.285238781147
+state,3,population_per_facility,Borno,,North East,7542871.99369157,368,20496.934765466223
+state,4,population_per_facility,Zamfara,,North West,5224378.611250732,287,18203.409795298718
+state,5,population_per_facility,Bauchi,,North East,7678824.626544176,430,17857.731689637618
+state,6,population_per_facility,Kebbi,,North West,5109606.637484993,290,17619.33323270687
+state,7,population_per_facility,Gombe,,North East,3681925.747512883,230,16008.372815273404
+state,8,population_per_facility,Sokoto,,North West,5814268.254409421,377,15422.46221328759
+state,9,population_per_facility,Katsina,,North West,9280352.25098792,665,13955.416918778828
+state,10,population_per_facility,Kano,,North West,15537706.232339302,1200,12948.08852694942
+state,1,facility_population_gap_pp,Kano,,North West,15537706.232339302,1200,-3.2302467479899035
+state,2,facility_population_gap_pp,Jigawa,,North West,6522398.226273533,73,-2.5715852572524143
+state,3,facility_population_gap_pp,Borno,,North East,7542871.99369157,368,-2.173626355803055
+state,4,facility_population_gap_pp,Katsina,,North West,9280352.25098792,665,-2.075364636095694
+state,5,facility_population_gap_pp,Bauchi,,North East,7678824.626544176,430,-2.0565494035029133
+state,6,facility_population_gap_pp,Kaduna,,North West,9955470.946294622,968,-1.5077570374010776
+state,7,facility_population_gap_pp,Zamfara,,North West,5224378.611250732,287,-1.4148761651831314
+state,8,facility_population_gap_pp,Sokoto,,North West,5814268.254409421,377,-1.4120908384180273
+state,9,facility_population_gap_pp,Yobe,,North East,4268099.067727421,158,-1.3716959542881821
+state,10,facility_population_gap_pp,Kebbi,,North West,5109606.637484993,290,-1.3575333928798519
+LGA,1,facilities_per_10000,Lagos Island,Lagos,South West,66135.55963134766,65,9.828298174586033
+LGA,2,facilities_per_10000,Aba North,Abia,South East,150418.17041015625,134,8.908498197698615
+LGA,3,facilities_per_10000,Obi,Benue,North Central,91246.55726107353,74,8.109895016452194
+LGA,4,facilities_per_10000,Apa,Benue,North Central,64247.417774775306,47,7.315469107997839
+LGA,5,facilities_per_10000,Gwer West,Benue,North Central,92511.12668674732,63,6.809991647093956
+LGA,6,facilities_per_10000,Onitsha South,Anambra,South East,102258.32962036131,64,6.258658853279034
+LGA,7,facilities_per_10000,Ugwunagbo,Abia,South East,98226.1838874818,60,6.108350912698599
+LGA,8,facilities_per_10000,Aba South,Abia,South East,294901.5732421875,178,6.035912187345903
+LGA,9,facilities_per_10000,Ogbaru,Anambra,South East,169973.7371616353,100,5.883261830320628
+LGA,10,facilities_per_10000,Oredo,Edo,South South,405677.6287159963,226,5.570925878148838
+LGA,1,facilities_per_10000,Maigatari,Jigawa,North West,250390.66035597253,0,0.0
+LGA,2,facilities_per_10000,Biriniwa,Jigawa,North West,155525.4451705775,0,0.0
+LGA,3,facilities_per_10000,Roni,Jigawa,North West,175326.4415049305,0,0.0
+LGA,4,facilities_per_10000,Yankwashi,Jigawa,North West,139243.4392257152,0,0.0
+LGA,5,facilities_per_10000,Miga,Jigawa,North West,146121.95249418134,0,0.0
+LGA,6,facilities_per_10000,Kiri Kasamma,Jigawa,North West,183817.8729067444,0,0.0
+LGA,7,facilities_per_10000,Kazaure,Jigawa,North West,308306.7329044977,1,0.03243523067366044
+LGA,8,facilities_per_10000,Kafin Hausa,Jigawa,North West,513323.4083438537,2,0.038961792263724
+LGA,9,facilities_per_10000,Kukawa,Borno,North East,210732.16534462484,1,0.04745360056281067
+LGA,10,facilities_per_10000,Gwiwa,Jigawa,North West,190197.9545522711,1,0.05257680096266099
+LGA,1,population_per_facility,Kazaure,Jigawa,North West,308306.7329044977,1,308306.7329044977
+LGA,2,population_per_facility,Kafin Hausa,Jigawa,North West,513323.4083438537,2,256661.70417192686
+LGA,3,population_per_facility,Kukawa,Borno,North East,210732.16534462484,1,210732.16534462484
+LGA,4,population_per_facility,Gwiwa,Jigawa,North West,190197.9545522711,1,190197.9545522711
+LGA,5,population_per_facility,Guri,Jigawa,North West,169643.39151706174,1,169643.39151706174
+LGA,6,population_per_facility,Sule-Tankarkar,Jigawa,North West,140541.77338135464,1,140541.77338135464
+LGA,7,population_per_facility,Buji,Jigawa,North West,132946.79562076967,1,132946.79562076967
+LGA,8,population_per_facility,Garki,Jigawa,North West,230063.5305242324,2,115031.7652621162
+LGA,9,population_per_facility,Mobbar,Borno,North East,321637.8740736121,3,107212.62469120404
+LGA,10,population_per_facility,Jahun,Jigawa,North West,312604.85442003945,3,104201.61814001315
+LGA,1,facility_population_gap_pp,Obia/Akpor,Rivers,South South,2887426.3850507736,41,-1.1111022848335925
+LGA,2,facility_population_gap_pp,Abuja Municipal,Federal Capital Territory,North Central,3325799.6651470866,182,-0.89014352880063
+LGA,3,facility_population_gap_pp,Ado-Odo/Ota,Ogun,South West,3412646.6616641344,224,-0.8057022340783425
+LGA,4,facility_population_gap_pp,Maiduguri,Borno,North East,1706455.0929853916,51,-0.5792638743400743
+LGA,5,facility_population_gap_pp,Ifo,Ogun,South West,2304224.9311503177,215,-0.3596904798780731
+LGA,6,facility_population_gap_pp,Kumbotso,Kano,North West,1284734.5743761065,65,-0.35919501769251755
+LGA,7,facility_population_gap_pp,Jere,Borno,North East,974178.0907110218,31,-0.3252388297072752
+LGA,8,facility_population_gap_pp,Igabi,Kaduna,North West,1147760.9315731442,59,-0.31821008754494967
+LGA,9,facility_population_gap_pp,Yenegoa,Bayelsa,South South,1669562.5124425883,140,-0.30624559324346634
+LGA,10,facility_population_gap_pp,Gusau,Zamfara,North West,1002692.9353587208,43,-0.30268902799936026

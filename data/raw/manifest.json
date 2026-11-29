@@ -1,0 +1,45 @@
+{
+  "downloaded_at": "2026-11-28T17:40:09.903815+00:00",
+  "files": [
+    {
+      "group": "facilities",
+      "title": "GRID3 NGA - Health Facilities v4.0 (point geopackage)",
+      "dataset_url": "https://data.humdata.org/dataset/grid3-nga-health-facilities-v4-0",
+      "source_url": "https://data.humdata.org/dataset/8fc250b2-5805-4f7a-8818-031efab5b36c/resource/68a37a8f-80ef-4b80-a343-da8bf54c4d62/download/grid3_nga_health_facility_v4.gpkg",
+      "file": "grid3_nga_health_facility_v4.gpkg",
+      "bytes": 27598848,
+      "sha256": "9404c6357a9fc717a8a4237c16f1d2908abe70939d2a91bc4183562fa4d66168",
+      "redownloaded": true
+    },
+    {
+      "group": "facilities",
+      "title": "GRID3 NGA Health Facilities v4.0 release notes",
+      "dataset_url": "https://data.humdata.org/dataset/grid3-nga-health-facilities-v4-0",
+      "source_url": "https://data.humdata.org/dataset/8fc250b2-5805-4f7a-8818-031efab5b36c/resource/c0946946-0d0f-4a65-b822-0506234c252b/download/grid3-nga-health-facilities-v4.0-data-release-notes.pdf",
+      "file": "grid3_nga_health_facilities_v4_release_notes.pdf",
+      "bytes": 480173,
+      "sha256": "4bcde05449edf4dfa2bb056e56869a83f35fde6a66faedf8798eeb947d7e1a84",
+      "redownloaded": true
+    },
+    {
+      "group": "boundaries",
+      "title": "Nigeria COD-AB administrative boundaries (GeoJSON, all levels)",
+      "dataset_url": "https://data.humdata.org/dataset/cod-ab-nga",
+      "source_url": "https://data.humdata.org/dataset/81ac1d38-f603-4a98-804d-325c658599a3/resource/7e30ec96-7f29-4ee8-9f4c-77633b353cbb/download/nga_admin_boundaries.geojson.zip",
+      "file": "nga_admin_boundaries.geojson.zip",
+      "bytes": 11395117,
+      "sha256": "40180271a90a545153f97eee044db1c46ec67cba51788529df9a25918abd1d92",
+      "redownloaded": true
+    },
+    {
+      "group": "population",
+      "title": "WorldPop constrained population count 2025, 1 km",
+      "dataset_url": "https://data.humdata.org/dataset/worldpop-population-counts-2015-2030-nga",
+      "source_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2025/NGA/v1/1km_ua/constrained/nga_pop_2025_CN_1km_R2025A_UA_v1.tif",
+      "file": "nga_pop_2025_cn_1km.tif",
+      "bytes": 4373454,
+      "sha256": "1442628f7b0094c20870776f08d551f2d5ce192932096c45fd9629a711442d66",
+      "redownloaded": true
+    }
+  ]
+}

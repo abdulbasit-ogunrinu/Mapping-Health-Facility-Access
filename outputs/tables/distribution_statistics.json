@@ -1,0 +1,9 @@
+{
+  "lga_pearson_population_vs_facilities": 0.5653600675160004,
+  "lga_spearman_population_vs_facilities": 0.428364090850637,
+  "lga_pearson_population_vs_rate": -0.06545009255814922,
+  "gini_lga_rate": 0.49688126886383677,
+  "gini_state_rate": 0.3092831575438732,
+  "gini_lga_facility_count": 0.4769756228604888,
+  "gini_lga_population": 0.3688620398579467
+}

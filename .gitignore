@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local binary workaround folder created by src/bootstrap.py
+.vendor/
+
+# Partially downloaded files
+*.part
+
+# Raw source downloads (~42 MB). Re-create them with:
+#   python src/fetch_data.py
+# Keep the manifest and source notes so the downloads remain verifiable.
+data/raw/*
+!data/raw/sources.md
+!data/raw/manifest.json
+
+# Generated intermediate datasets (~35 MB). Re-create them with:
+#   python src/build_dataset.py (or python run_analysis.py)
+data/processed/
+
+# Optional: the LGA map is a single ~29 MB generated HTML file.
+# Uncomment to keep the repository small; the README link will then need a
+# GitHub Release or GitHub Pages URL instead.
+# outputs/maps/lga_access_interactive.html
