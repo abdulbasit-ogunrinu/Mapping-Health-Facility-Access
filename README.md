@@ -105,6 +105,13 @@ Dense grid cells hold 82% of geolocated functional facilities but 78% of the pop
 
 ---
 
+## Contributors
+
+- [Ogunrinu Abdulbasit](https://github.com/abdulbasit-ogunrinu)
+- [Blueeloop](https://github.com/Blueeloop)
+
+---
+
 ## Data and Methods
 
 ### Data Sources
